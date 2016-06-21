@@ -88,6 +88,10 @@ Participated on develop mobile application for iOS and Android:
 
 - **MIIC** - iOS client for online education portal (B2B app).
 
+- **Boba** - iOS application for playing internet radio stations (company internal product)
+
+- **MxV** - tvOS application for playing internet video playlists (company internal product)
+
 ###EDUCATION
 2007 	Incomplete higher education in Microelectronics, Sevastopol National Technical University
 Sevastopol, Ukraine
