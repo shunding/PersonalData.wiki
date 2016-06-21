@@ -10,11 +10,9 @@ alex.drozhak@me.com
 
 alexshunding
 
-**LinkedIn:**
+**[LinkedIn Profile](https://ru.linkedin.com/in/alexdrozhak)**
 
-http://www.linkedin.com/pub/alex-drozhak/69/a02/20b
-
-**iOS (iPhone, iPad) - OS X - Objective C/Swift/C/C++ - Android - Java**
+**iOS (iPhone, iPad) - tvOS - OS X - Objective C/Swift/C/C++ - Android - Java**
 
 ###SUMMARY
 - Energetic, self-motivated software engineer with 5 year experience  in full life-cycle development, including analysis, design, development, deployment, testing, documentation, implementation, and maintenance of mobile applications.
