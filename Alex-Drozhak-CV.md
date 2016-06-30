@@ -76,7 +76,7 @@ Participated on develop mobile application for iOS and Android:
 
 ***
 
-**Senior iOS Software Engineer** - _**Provectus**_, Ukraine Corporate Office, Feb 2014 - Present
+**Senior iOS Software Engineer** - _**Provectus**_, Ukraine Corporate Office, Feb 2014 - Jul 2016
 
 - **Sony Music Unlimited** - official iOS client for Sony’s Music Unlimited service.
 
