@@ -12,34 +12,34 @@ alexshunding
 
 **[LinkedIn Profile](https://ru.linkedin.com/in/alexdrozhak)**
 
-**iOS (iPhone, iPad) - tvOS - OS X - Objective C/Swift/C/C++ - Android - Java**
+**iOS (iPhone, iPad) - tvOS - OS X - Objective C/Swift/C/C++**
 
-##SUMMARY
+## SUMMARY
+
 - Energetic, self-motivated software engineer with more than 5 year experience  in full life-cycle development, including analysis, design, development, deployment, testing, documentation, implementation, and maintenance of mobile applications.
-- Experience in designing and developing mobile applications for iOS based on CocoaTouch / cocos2d using XCode and AppCode.
-- Experience in designing and developing mobile applications for Android OS based on ADT / cocos2d-x using Intellij IDEA, Eclipse
+- Experience in designing and developing mobile applications for iOS based on CocoaTouch / Cocoa using XCode and AppCode.
 - Experience in designing and developing Windows network services and client applications for them.
 - Deep understanding of development process – from designing and planning, up to integration and further support.
-- Experience in TDD (Test-driven development) with XCTest/OCUnit/JUnit/Robolectric frameworks.
+- Experience in TDD (Test-driven development) with XCTest/OCUnit frameworks.
 - Experience in Continuous Integration using TeamCity/Jenkins/Hudson build servers.    
 - Excellent analytical, problem solving, communication, and team skills.
 
 ***
 
-##TECHNICAL PROFILE
+## TECHNICAL PROFILE
 
-**Programming Languages:**		Objective-C / Swift (iOS, OS X), Java (Android), C, C++, C#
+**Programming Languages:**	Objective-C / Swift (iOS, OS X), Java (Android), C, C++
 
-**Scripting Languages:**	JavaScript, Shell
+**Scripting Languages:**	Shell, Python, Ruby
 
 **Frameworks:**	Cocoa Touch, Cocoa, Core Data, Cocos2d, Android, Facebook SDK(iOS/Android), Twitter 
-SDK(iOS/Android), .NET
+SDK(iOS/Android)
 
 **Database:**		MySQL, SQLite, Realm
 
 **Data Interchange:**	XML, JSON, REST
 
-**Version Control:**	GIT, Mercurial
+**Version Control:**	GIT, Mercurial, SVN
 
 **Other Tools:**	Photoshop, 3ds max, Maya
 
@@ -47,7 +47,7 @@ SDK(iOS/Android), .NET
 
 ***
 
-##EXPERIENCE
+## EXPERIENCE
 
 **Senior Software engineer - iPhone / iPad / Android Developer**, _**Intechcenter**_ Ukraine Corporate Office, May 2012 - Present
 
@@ -91,18 +91,23 @@ Participated on develop mobile application for iOS and Android:
 
 - **MIIC** - iOS client for online education portal (B2B app).
 
-- **Boba** - iOS application for playing internet radio stations (company internal product)
+- **Boba (Completely in Swift)** - iOS application for playing internet radio stations (company internal product)
 
-- **MxV** - tvOS application for playing internet video playlists (company internal product)
+- **MxV (Completely in Swift)** - tvOS application for playing internet video playlists (company internal product)
 
-- **BreathResearch** - OS X scientific application for respiratory acoustic analytics using DSP. 
+- **BreathResearch** - OS X scientific application for respiratory acoustic analytics using DSP.
+
+- **[MyBreath App](https://itunes.apple.com/us/app/mybreath-app/id1199130108?mt=8) (Completely in Swift)** - iOS app for breath analysis and trainings.
 
 ***
 
 **Senior iOS Software Developer / Tech Lead** - _**Bekitzur**_, St. Petersburg Dev Office, Jul 2016 - present
 
-- **PositionIn** - social platform for business: [Kenya Red Cross Society](https://itunes.apple.com/us/developer/kenya-red-cross-society/id1091672570)
+- **PositionIn (Completely in Swift)** - social platform for business: [Kenya Red Cross Society](https://itunes.apple.com/us/developer/kenya-red-cross-society/id1091672570), [South Africa Red Cross Society](https://itunes.apple.com/us/app/south-african-red-cross/id1128413739?mt=8)
 
-###EDUCATION
+- **[Gwynnie Bee](https://itunes.apple.com/us/app/gwynnie-bee-the-newest-trend-in-fashion/id981897219?mt=8) (Completely in Swift)** - Women’s clothing rental subscription service for sizes 10-32. 
+
+### EDUCATION
+
 2007 	Incomplete higher education in Microelectronics, Sevastopol National Technical University
 Sevastopol, Ukraine
