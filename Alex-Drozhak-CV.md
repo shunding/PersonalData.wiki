@@ -101,11 +101,23 @@ Participated on develop mobile application for iOS and Android:
 
 ***
 
-**Senior iOS Software Developer / Tech Lead** - _**Bekitzur**_, St. Petersburg Dev Office, Jul 2016 - present
+**Senior iOS Software Developer / Tech Lead** - _**Bekitzur**_, St. Petersburg Dev Office, Jul 2016 - Sep 2017
 
 - **PositionIn (Completely in Swift)** - social platform for business: [Kenya Red Cross Society](https://itunes.apple.com/us/developer/kenya-red-cross-society/id1091672570), [South Africa Red Cross Society](https://itunes.apple.com/us/app/south-african-red-cross/id1128413739?mt=8)
 
-- **[Gwynnie Bee](https://itunes.apple.com/us/app/gwynnie-bee-the-newest-trend-in-fashion/id981897219?mt=8) (Completely in Swift)** - Women’s clothing rental subscription service for sizes 10-32. 
+- **[Gwynnie Bee](https://itunes.apple.com/us/app/gwynnie-bee-the-newest-trend-in-fashion/id981897219?mt=8) (Completely in Swift)** - Women’s clothing rental subscription service for sizes 10-32.
+
+***
+
+**Senior iOS Software Developer** - _**TruckerPath Inc.**_, Moscow Dev Office, Sep 2017 - Jan 2018
+
+- **[Truckloads - Truck Load Boards](https://itunes.apple.com/us/app/truckloads-truck-load-boards/id1007287939?mt=8)** - America’s Most Popular Load Board App for truckers.
+
+***
+
+**Lead iOS Software Developer** - _**TSUM Department Store**_, Moscow Dev Office, Jan 2018 - present
+
+- **[TSUM - online fashion store](https://itunes.apple.com/us/app/tsum-online-fashion-store/id1089560311?mt=8)** - TSUM Department Store's online shopping app.
 
 ### EDUCATION
 
