@@ -1,5 +1,7 @@
 # ALEX DROZHAK
 
+<img width="200" src="https://user-images.githubusercontent.com/1822017/116223223-fdfad680-a757-11eb-96c8-fcfc6cc29ee1.jpg">
+
 **Email:** 
 
 shundin@gmail.com
